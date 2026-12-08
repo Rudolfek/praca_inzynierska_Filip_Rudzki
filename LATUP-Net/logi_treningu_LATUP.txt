@@ -1,0 +1,836 @@
+python wersja_64_2.py
+Przetworzono 10 pacjentów | Czas: 58.6 s
+Przetworzono 20 pacjentów | Czas: 65.0 s
+Przetworzono 30 pacjentów | Czas: 64.8 s
+Przetworzono 40 pacjentów | Czas: 64.9 s
+Przetworzono 50 pacjentów | Czas: 64.8 s
+Przetworzono 60 pacjentów | Czas: 64.6 s
+Przetworzono 70 pacjentów | Czas: 64.6 s
+Przetworzono 80 pacjentów | Czas: 64.7 s
+Przetworzono 90 pacjentów | Czas: 64.6 s
+Przetworzono 100 pacjentów | Czas: 64.6 s
+Przetworzono 110 pacjentów | Czas: 64.6 s
+Przetworzono 120 pacjentów | Czas: 64.6 s
+Przetworzono 130 pacjentów | Czas: 64.7 s
+Przetworzono 140 pacjentów | Czas: 65.0 s
+Epoka 1/50 | Loss: 0.7826239665349325 | Czas epoki: 952.0462436676025
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 58.0 s
+Przetworzono 20 pacjentów | Czas: 64.5 s
+Przetworzono 30 pacjentów | Czas: 64.6 s
+Przetworzono 40 pacjentów | Czas: 64.4 s
+Przetworzono 50 pacjentów | Czas: 64.5 s
+Przetworzono 60 pacjentów | Czas: 65.0 s
+Przetworzono 70 pacjentów | Czas: 64.8 s
+Przetworzono 80 pacjentów | Czas: 64.7 s
+Przetworzono 90 pacjentów | Czas: 64.9 s
+Przetworzono 100 pacjentów | Czas: 64.4 s
+Przetworzono 110 pacjentów | Czas: 64.5 s
+Przetworzono 120 pacjentów | Czas: 64.9 s
+Przetworzono 130 pacjentów | Czas: 64.8 s
+Przetworzono 140 pacjentów | Czas: 64.6 s
+Epoka 2/50 | Loss: 0.6203415401938821 | Czas epoki: 950.1233561038971
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 57.9 s
+Przetworzono 20 pacjentów | Czas: 64.5 s
+Przetworzono 30 pacjentów | Czas: 64.3 s
+Przetworzono 40 pacjentów | Czas: 64.5 s
+Przetworzono 50 pacjentów | Czas: 64.4 s
+Przetworzono 60 pacjentów | Czas: 64.3 s
+Przetworzono 70 pacjentów | Czas: 64.5 s
+Przetworzono 80 pacjentów | Czas: 64.4 s
+Przetworzono 90 pacjentów | Czas: 64.5 s
+Przetworzono 100 pacjentów | Czas: 64.6 s
+Przetworzono 110 pacjentów | Czas: 64.4 s
+Przetworzono 120 pacjentów | Czas: 64.5 s
+Przetworzono 130 pacjentów | Czas: 64.6 s
+Przetworzono 140 pacjentów | Czas: 64.4 s
+Epoka 3/50 | Loss: 0.3237055069735261 | Czas epoki: 947.2002968788147
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 57.9 s
+Przetworzono 20 pacjentów | Czas: 64.4 s
+Przetworzono 30 pacjentów | Czas: 64.5 s
+Przetworzono 40 pacjentów | Czas: 64.4 s
+Przetworzono 50 pacjentów | Czas: 64.4 s
+Przetworzono 60 pacjentów | Czas: 64.7 s
+Przetworzono 70 pacjentów | Czas: 64.5 s
+Przetworzono 80 pacjentów | Czas: 64.5 s
+Przetworzono 90 pacjentów | Czas: 64.5 s
+Przetworzono 100 pacjentów | Czas: 64.5 s
+Przetworzono 110 pacjentów | Czas: 64.4 s
+Przetworzono 120 pacjentów | Czas: 64.3 s
+Przetworzono 130 pacjentów | Czas: 64.5 s
+Przetworzono 140 pacjentów | Czas: 64.7 s
+Epoka 4/50 | Loss: 0.22372962230322313 | Czas epoki: 947.7017338275909
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 57.9 s
+Przetworzono 20 pacjentów | Czas: 64.5 s
+Przetworzono 30 pacjentów | Czas: 64.9 s
+Przetworzono 40 pacjentów | Czas: 64.4 s
+Przetworzono 50 pacjentów | Czas: 64.6 s
+Przetworzono 60 pacjentów | Czas: 64.6 s
+Przetworzono 70 pacjentów | Czas: 64.4 s
+Przetworzono 80 pacjentów | Czas: 64.5 s
+Przetworzono 90 pacjentów | Czas: 64.5 s
+Przetworzono 100 pacjentów | Czas: 64.3 s
+Przetworzono 110 pacjentów | Czas: 64.2 s
+Przetworzono 120 pacjentów | Czas: 64.4 s
+Przetworzono 130 pacjentów | Czas: 64.3 s
+Przetworzono 140 pacjentów | Czas: 64.5 s
+Epoka 5/50 | Loss: 0.21394479148039203 | Czas epoki: 947.3388769626617
+Val_loss: 0.15895489065183532
+dice: 0.6087236205736796 | iou: 0.49062415543529725 | swoistosc: 0.9925322499540117 | czulosc: 0.7521491216288673
+--------------------------------------------------
+Zapisano nowe wagi na dysku (Błąd: 0.1590)
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 58.6 s
+Przetworzono 20 pacjentów | Czas: 64.4 s
+Przetworzono 30 pacjentów | Czas: 64.3 s
+Przetworzono 40 pacjentów | Czas: 64.6 s
+Przetworzono 50 pacjentów | Czas: 64.7 s
+Przetworzono 60 pacjentów | Czas: 65.0 s
+Przetworzono 70 pacjentów | Czas: 64.3 s
+Przetworzono 80 pacjentów | Czas: 64.8 s
+Przetworzono 90 pacjentów | Czas: 64.7 s
+Przetworzono 100 pacjentów | Czas: 64.8 s
+Przetworzono 110 pacjentów | Czas: 64.7 s
+Przetworzono 120 pacjentów | Czas: 65.2 s
+Przetworzono 130 pacjentów | Czas: 65.6 s
+Przetworzono 140 pacjentów | Czas: 65.4 s
+Epoka 6/50 | Loss: 0.18259721857552624 | Czas epoki: 953.1113810539246
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 58.0 s
+Przetworzono 20 pacjentów | Czas: 64.5 s
+Przetworzono 30 pacjentów | Czas: 64.9 s
+Przetworzono 40 pacjentów | Czas: 64.5 s
+Przetworzono 50 pacjentów | Czas: 64.7 s
+Przetworzono 60 pacjentów | Czas: 64.9 s
+Przetworzono 70 pacjentów | Czas: 64.8 s
+Przetworzono 80 pacjentów | Czas: 64.6 s
+Przetworzono 90 pacjentów | Czas: 64.7 s
+Przetworzono 100 pacjentów | Czas: 64.7 s
+Przetworzono 110 pacjentów | Czas: 64.6 s
+Przetworzono 120 pacjentów | Czas: 64.9 s
+Przetworzono 130 pacjentów | Czas: 64.7 s
+Przetworzono 140 pacjentów | Czas: 65.4 s
+Epoka 7/50 | Loss: 0.17520675118885884 | Czas epoki: 952.0627996921539
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 58.2 s
+Przetworzono 20 pacjentów | Czas: 64.5 s
+Przetworzono 30 pacjentów | Czas: 64.7 s
+Przetworzono 40 pacjentów | Czas: 64.5 s
+Przetworzono 50 pacjentów | Czas: 64.6 s
+Przetworzono 60 pacjentów | Czas: 64.3 s
+Przetworzono 70 pacjentów | Czas: 64.7 s
+Przetworzono 80 pacjentów | Czas: 64.6 s
+Przetworzono 90 pacjentów | Czas: 64.7 s
+Przetworzono 100 pacjentów | Czas: 64.5 s
+Przetworzono 110 pacjentów | Czas: 64.8 s
+Przetworzono 120 pacjentów | Czas: 64.9 s
+Przetworzono 130 pacjentów | Czas: 64.7 s
+Przetworzono 140 pacjentów | Czas: 64.5 s
+Epoka 8/50 | Loss: 0.18062962105079572 | Czas epoki: 949.9177470207214
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 58.1 s
+Przetworzono 20 pacjentów | Czas: 65.1 s
+Przetworzono 30 pacjentów | Czas: 64.4 s
+Przetworzono 40 pacjentów | Czas: 64.7 s
+Przetworzono 50 pacjentów | Czas: 64.5 s
+Przetworzono 60 pacjentów | Czas: 64.5 s
+Przetworzono 70 pacjentów | Czas: 64.6 s
+Przetworzono 80 pacjentów | Czas: 64.7 s
+Przetworzono 90 pacjentów | Czas: 64.4 s
+Przetworzono 100 pacjentów | Czas: 64.8 s
+Przetworzono 110 pacjentów | Czas: 65.2 s
+Przetworzono 120 pacjentów | Czas: 65.1 s
+Przetworzono 130 pacjentów | Czas: 64.7 s
+Przetworzono 140 pacjentów | Czas: 64.8 s
+Epoka 9/50 | Loss: 0.17075197104694081 | Czas epoki: 951.2756993770599
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 58.1 s
+Przetworzono 20 pacjentów | Czas: 64.5 s
+Przetworzono 30 pacjentów | Czas: 64.7 s
+Przetworzono 40 pacjentów | Czas: 64.7 s
+Przetworzono 50 pacjentów | Czas: 64.6 s
+Przetworzono 60 pacjentów | Czas: 65.0 s
+Przetworzono 70 pacjentów | Czas: 64.9 s
+Przetworzono 80 pacjentów | Czas: 64.8 s
+Przetworzono 90 pacjentów | Czas: 65.2 s
+Przetworzono 100 pacjentów | Czas: 65.9 s
+Przetworzono 110 pacjentów | Czas: 64.8 s
+Przetworzono 120 pacjentów | Czas: 64.5 s
+Przetworzono 130 pacjentów | Czas: 65.2 s
+Przetworzono 140 pacjentów | Czas: 65.1 s
+Epoka 10/50 | Loss: 0.1598213697675945 | Czas epoki: 954.0129692554474
+Val_loss: 0.21842387980884975
+dice: 0.5460456403800182 | iou: 0.42950894497334957 | swoistosc: 0.9811267157395681 | czulosc: 0.8435659607251486
+--------------------------------------------------
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 58.1 s
+Przetworzono 20 pacjentów | Czas: 64.6 s
+Przetworzono 30 pacjentów | Czas: 65.2 s
+Przetworzono 40 pacjentów | Czas: 64.6 s
+Przetworzono 50 pacjentów | Czas: 64.9 s
+Przetworzono 60 pacjentów | Czas: 64.7 s
+Przetworzono 70 pacjentów | Czas: 65.3 s
+Przetworzono 80 pacjentów | Czas: 65.6 s
+Przetworzono 90 pacjentów | Czas: 64.4 s
+Przetworzono 100 pacjentów | Czas: 64.8 s
+Przetworzono 110 pacjentów | Czas: 64.8 s
+Przetworzono 120 pacjentów | Czas: 65.7 s
+Przetworzono 130 pacjentów | Czas: 65.6 s
+Przetworzono 140 pacjentów | Czas: 65.3 s
+Epoka 11/50 | Loss: 0.164403356915834 | Czas epoki: 955.5252470970154
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 58.0 s
+Przetworzono 20 pacjentów | Czas: 64.6 s
+Przetworzono 30 pacjentów | Czas: 64.7 s
+Przetworzono 40 pacjentów | Czas: 64.7 s
+Przetworzono 50 pacjentów | Czas: 64.7 s
+Przetworzono 60 pacjentów | Czas: 64.8 s
+Przetworzono 70 pacjentów | Czas: 65.3 s
+Przetworzono 80 pacjentów | Czas: 65.1 s
+Przetworzono 90 pacjentów | Czas: 64.5 s
+Przetworzono 100 pacjentów | Czas: 65.1 s
+Przetworzono 110 pacjentów | Czas: 64.9 s
+Przetworzono 120 pacjentów | Czas: 65.2 s
+Przetworzono 130 pacjentów | Czas: 64.6 s
+Przetworzono 140 pacjentów | Czas: 64.9 s
+Epoka 12/50 | Loss: 0.15350175953033018 | Czas epoki: 952.8061800003052
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 59.4 s
+Przetworzono 20 pacjentów | Czas: 64.7 s
+Przetworzono 30 pacjentów | Czas: 64.3 s
+Przetworzono 40 pacjentów | Czas: 64.8 s
+Przetworzono 50 pacjentów | Czas: 64.3 s
+Przetworzono 60 pacjentów | Czas: 64.5 s
+Przetworzono 70 pacjentów | Czas: 64.9 s
+Przetworzono 80 pacjentów | Czas: 65.2 s
+Przetworzono 90 pacjentów | Czas: 65.4 s
+Przetworzono 100 pacjentów | Czas: 64.9 s
+Przetworzono 110 pacjentów | Czas: 64.9 s
+Przetworzono 120 pacjentów | Czas: 65.3 s
+Przetworzono 130 pacjentów | Czas: 64.4 s
+Przetworzono 140 pacjentów | Czas: 65.0 s
+Epoka 13/50 | Loss: 0.15317798770812094 | Czas epoki: 954.1252920627594
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 58.1 s
+Przetworzono 20 pacjentów | Czas: 64.5 s
+Przetworzono 30 pacjentów | Czas: 65.4 s
+Przetworzono 40 pacjentów | Czas: 64.7 s
+Przetworzono 50 pacjentów | Czas: 64.6 s
+Przetworzono 60 pacjentów | Czas: 65.3 s
+Przetworzono 70 pacjentów | Czas: 64.9 s
+Przetworzono 80 pacjentów | Czas: 64.8 s
+Przetworzono 90 pacjentów | Czas: 64.4 s
+Przetworzono 100 pacjentów | Czas: 64.6 s
+Przetworzono 110 pacjentów | Czas: 64.6 s
+Przetworzono 120 pacjentów | Czas: 65.2 s
+Przetworzono 130 pacjentów | Czas: 64.5 s
+Przetworzono 140 pacjentów | Czas: 64.7 s
+Epoka 14/50 | Loss: 0.15926326578166208 | Czas epoki: 951.8150491714478
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 58.1 s
+Przetworzono 20 pacjentów | Czas: 65.5 s
+Przetworzono 30 pacjentów | Czas: 65.3 s
+Przetworzono 40 pacjentów | Czas: 65.5 s
+Przetworzono 50 pacjentów | Czas: 65.9 s
+Przetworzono 60 pacjentów | Czas: 64.6 s
+Przetworzono 70 pacjentów | Czas: 66.4 s
+Przetworzono 80 pacjentów | Czas: 66.0 s
+Przetworzono 90 pacjentów | Czas: 64.7 s
+Przetworzono 100 pacjentów | Czas: 65.3 s
+Przetworzono 110 pacjentów | Czas: 65.5 s
+Przetworzono 120 pacjentów | Czas: 64.9 s
+Przetworzono 130 pacjentów | Czas: 64.7 s
+Przetworzono 140 pacjentów | Czas: 64.6 s
+Epoka 15/50 | Loss: 0.150088145163189 | Czas epoki: 959.1012711524963
+Val_loss: 0.28086528099245495
+dice: 0.47111843526363373 | iou: 0.3639048718743854 | swoistosc: 0.9660525752438439 | czulosc: 0.850417951742808
+--------------------------------------------------
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 57.9 s
+Przetworzono 20 pacjentów | Czas: 66.3 s
+Przetworzono 30 pacjentów | Czas: 65.6 s
+Przetworzono 40 pacjentów | Czas: 65.4 s
+Przetworzono 50 pacjentów | Czas: 65.5 s
+Przetworzono 60 pacjentów | Czas: 65.5 s
+Przetworzono 70 pacjentów | Czas: 65.4 s
+Przetworzono 80 pacjentów | Czas: 65.2 s
+Przetworzono 90 pacjentów | Czas: 65.1 s
+Przetworzono 100 pacjentów | Czas: 64.6 s
+Przetworzono 110 pacjentów | Czas: 65.4 s
+Przetworzono 120 pacjentów | Czas: 65.3 s
+Przetworzono 130 pacjentów | Czas: 64.8 s
+Przetworzono 140 pacjentów | Czas: 65.5 s
+Epoka 16/50 | Loss: 0.1510719242347341 | Czas epoki: 960.8546397686005
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 57.9 s
+Przetworzono 20 pacjentów | Czas: 64.5 s
+Przetworzono 30 pacjentów | Czas: 64.7 s
+Przetworzono 40 pacjentów | Czas: 64.4 s
+Przetworzono 50 pacjentów | Czas: 64.5 s
+Przetworzono 60 pacjentów | Czas: 65.0 s
+Przetworzono 70 pacjentów | Czas: 64.5 s
+Przetworzono 80 pacjentów | Czas: 64.6 s
+Przetworzono 90 pacjentów | Czas: 64.6 s
+Przetworzono 100 pacjentów | Czas: 64.4 s
+Przetworzono 110 pacjentów | Czas: 64.5 s
+Przetworzono 120 pacjentów | Czas: 64.4 s
+Przetworzono 130 pacjentów | Czas: 64.7 s
+Przetworzono 140 pacjentów | Czas: 65.0 s
+Epoka 17/50 | Loss: 0.14412845379742636 | Czas epoki: 949.3317651748657
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 58.1 s
+Przetworzono 20 pacjentów | Czas: 64.6 s
+Przetworzono 30 pacjentów | Czas: 64.5 s
+Przetworzono 40 pacjentów | Czas: 65.0 s
+Przetworzono 50 pacjentów | Czas: 64.4 s
+Przetworzono 60 pacjentów | Czas: 64.7 s
+Przetworzono 70 pacjentów | Czas: 65.7 s
+Przetworzono 80 pacjentów | Czas: 64.6 s
+Przetworzono 90 pacjentów | Czas: 64.6 s
+Przetworzono 100 pacjentów | Czas: 64.4 s
+Przetworzono 110 pacjentów | Czas: 64.5 s
+Przetworzono 120 pacjentów | Czas: 65.1 s
+Przetworzono 130 pacjentów | Czas: 64.6 s
+Przetworzono 140 pacjentów | Czas: 65.6 s
+Epoka 18/50 | Loss: 0.1307029552048161 | Czas epoki: 952.5477120876312
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 57.9 s
+Przetworzono 20 pacjentów | Czas: 64.7 s
+Przetworzono 30 pacjentów | Czas: 64.6 s
+Przetworzono 40 pacjentów | Czas: 64.6 s
+Przetworzono 50 pacjentów | Czas: 64.6 s
+Przetworzono 60 pacjentów | Czas: 64.7 s
+Przetworzono 70 pacjentów | Czas: 64.6 s
+Przetworzono 80 pacjentów | Czas: 64.6 s
+Przetworzono 90 pacjentów | Czas: 65.2 s
+Przetworzono 100 pacjentów | Czas: 64.5 s
+Przetworzono 110 pacjentów | Czas: 65.1 s
+Przetworzono 120 pacjentów | Czas: 65.2 s
+Przetworzono 130 pacjentów | Czas: 64.5 s
+Przetworzono 140 pacjentów | Czas: 64.7 s
+Epoka 19/50 | Loss: 0.13262336670744176 | Czas epoki: 951.0436038970947
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 57.9 s
+Przetworzono 20 pacjentów | Czas: 64.6 s
+Przetworzono 30 pacjentów | Czas: 64.4 s
+Przetworzono 40 pacjentów | Czas: 64.6 s
+Przetworzono 50 pacjentów | Czas: 64.7 s
+Przetworzono 60 pacjentów | Czas: 64.5 s
+Przetworzono 70 pacjentów | Czas: 64.4 s
+Przetworzono 80 pacjentów | Czas: 64.6 s
+Przetworzono 90 pacjentów | Czas: 64.5 s
+Przetworzono 100 pacjentów | Czas: 64.8 s
+Przetworzono 110 pacjentów | Czas: 64.9 s
+Przetworzono 120 pacjentów | Czas: 64.7 s
+Przetworzono 130 pacjentów | Czas: 65.2 s
+Przetworzono 140 pacjentów | Czas: 64.5 s
+Epoka 20/50 | Loss: 0.12652061717445348 | Czas epoki: 950.645379781723
+Val_loss: 0.17812172530425918
+dice: 0.6199385209216012 | iou: 0.510218213001887 | swoistosc: 0.9875335693359375 | czulosc: 0.7818279597494338
+--------------------------------------------------
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 58.1 s
+Przetworzono 20 pacjentów | Czas: 64.6 s
+Przetworzono 30 pacjentów | Czas: 64.8 s
+Przetworzono 40 pacjentów | Czas: 64.7 s
+Przetworzono 50 pacjentów | Czas: 64.8 s
+Przetworzono 60 pacjentów | Czas: 65.1 s
+Przetworzono 70 pacjentów | Czas: 64.9 s
+Przetworzono 80 pacjentów | Czas: 64.6 s
+Przetworzono 90 pacjentów | Czas: 64.5 s
+Przetworzono 100 pacjentów | Czas: 65.0 s
+Przetworzono 110 pacjentów | Czas: 64.8 s
+Przetworzono 120 pacjentów | Czas: 64.4 s
+Przetworzono 130 pacjentów | Czas: 64.7 s
+Przetworzono 140 pacjentów | Czas: 64.5 s
+Epoka 21/50 | Loss: 0.13197596300215947 | Czas epoki: 951.2947199344635
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 58.0 s
+Przetworzono 20 pacjentów | Czas: 64.6 s
+Przetworzono 30 pacjentów | Czas: 64.5 s
+Przetworzono 40 pacjentów | Czas: 64.4 s
+Przetworzono 50 pacjentów | Czas: 65.0 s
+Przetworzono 60 pacjentów | Czas: 64.4 s
+Przetworzono 70 pacjentów | Czas: 65.1 s
+Przetworzono 80 pacjentów | Czas: 64.3 s
+Przetworzono 90 pacjentów | Czas: 64.7 s
+Przetworzono 100 pacjentów | Czas: 64.5 s
+Przetworzono 110 pacjentów | Czas: 64.4 s
+Przetworzono 120 pacjentów | Czas: 64.5 s
+Przetworzono 130 pacjentów | Czas: 64.5 s
+Przetworzono 140 pacjentów | Czas: 64.7 s
+Epoka 22/50 | Loss: 0.1300140742187192 | Czas epoki: 949.094808101654
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 58.3 s
+Przetworzono 20 pacjentów | Czas: 64.9 s
+Przetworzono 30 pacjentów | Czas: 65.1 s
+Przetworzono 40 pacjentów | Czas: 64.4 s
+Przetworzono 50 pacjentów | Czas: 64.5 s
+Przetworzono 60 pacjentów | Czas: 64.5 s
+Przetworzono 70 pacjentów | Czas: 64.6 s
+Przetworzono 80 pacjentów | Czas: 64.5 s
+Przetworzono 90 pacjentów | Czas: 64.4 s
+Przetworzono 100 pacjentów | Czas: 64.4 s
+Przetworzono 110 pacjentów | Czas: 64.4 s
+Przetworzono 120 pacjentów | Czas: 64.8 s
+Przetworzono 130 pacjentów | Czas: 64.6 s
+Przetworzono 140 pacjentów | Czas: 64.6 s
+Epoka 23/50 | Loss: 0.12954499770183953 | Czas epoki: 949.6069922447205
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 58.7 s
+Przetworzono 20 pacjentów | Czas: 64.6 s
+Przetworzono 30 pacjentów | Czas: 65.3 s
+Przetworzono 40 pacjentów | Czas: 64.4 s
+Przetworzono 50 pacjentów | Czas: 64.5 s
+Przetworzono 60 pacjentów | Czas: 64.9 s
+Przetworzono 70 pacjentów | Czas: 64.5 s
+Przetworzono 80 pacjentów | Czas: 64.8 s
+Przetworzono 90 pacjentów | Czas: 64.6 s
+Przetworzono 100 pacjentów | Czas: 64.5 s
+Przetworzono 110 pacjentów | Czas: 64.7 s
+Przetworzono 120 pacjentów | Czas: 65.2 s
+Przetworzono 130 pacjentów | Czas: 64.7 s
+Przetworzono 140 pacjentów | Czas: 64.6 s
+Epoka 24/50 | Loss: 0.11993111578785644 | Czas epoki: 951.5926070213318
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 58.5 s
+Przetworzono 20 pacjentów | Czas: 64.9 s
+Przetworzono 30 pacjentów | Czas: 64.5 s
+Przetworzono 40 pacjentów | Czas: 64.6 s
+Przetworzono 50 pacjentów | Czas: 64.8 s
+Przetworzono 60 pacjentów | Czas: 64.4 s
+Przetworzono 70 pacjentów | Czas: 64.9 s
+Przetworzono 80 pacjentów | Czas: 64.5 s
+Przetworzono 90 pacjentów | Czas: 64.3 s
+Przetworzono 100 pacjentów | Czas: 65.1 s
+Przetworzono 110 pacjentów | Czas: 64.4 s
+Przetworzono 120 pacjentów | Czas: 64.5 s
+Przetworzono 130 pacjentów | Czas: 64.9 s
+Przetworzono 140 pacjentów | Czas: 64.6 s
+Epoka 25/50 | Loss: 0.12677982026318305 | Czas epoki: 951.3169050216675
+Val_loss: 0.16485157360633215
+dice: 0.6196034053961436 | iou: 0.5134288469950358 | swoistosc: 0.9873384336630503 | czulosc: 0.7553476227654351
+--------------------------------------------------
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 58.0 s
+Przetworzono 20 pacjentów | Czas: 64.4 s
+Przetworzono 30 pacjentów | Czas: 64.5 s
+Przetworzono 40 pacjentów | Czas: 64.6 s
+Przetworzono 50 pacjentów | Czas: 64.6 s
+Przetworzono 60 pacjentów | Czas: 64.6 s
+Przetworzono 70 pacjentów | Czas: 64.6 s
+Przetworzono 80 pacjentów | Czas: 64.4 s
+Przetworzono 90 pacjentów | Czas: 64.5 s
+Przetworzono 100 pacjentów | Czas: 64.5 s
+Przetworzono 110 pacjentów | Czas: 64.4 s
+Przetworzono 120 pacjentów | Czas: 64.9 s
+Przetworzono 130 pacjentów | Czas: 65.0 s
+Przetworzono 140 pacjentów | Czas: 64.4 s
+Epoka 26/50 | Loss: 0.11846453491218235 | Czas epoki: 949.1192309856415
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 58.1 s
+Przetworzono 20 pacjentów | Czas: 64.4 s
+Przetworzono 30 pacjentów | Czas: 64.4 s
+Przetworzono 40 pacjentów | Czas: 64.5 s
+Przetworzono 50 pacjentów | Czas: 64.6 s
+Przetworzono 60 pacjentów | Czas: 64.5 s
+Przetworzono 70 pacjentów | Czas: 64.5 s
+Przetworzono 80 pacjentów | Czas: 64.5 s
+Przetworzono 90 pacjentów | Czas: 65.0 s
+Przetworzono 100 pacjentów | Czas: 64.4 s
+Przetworzono 110 pacjentów | Czas: 64.6 s
+Przetworzono 120 pacjentów | Czas: 64.6 s
+Przetworzono 130 pacjentów | Czas: 64.4 s
+Przetworzono 140 pacjentów | Czas: 64.6 s
+Epoka 27/50 | Loss: 0.1159871917243312 | Czas epoki: 948.4977757930756
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 57.9 s
+Przetworzono 20 pacjentów | Czas: 64.8 s
+Przetworzono 30 pacjentów | Czas: 64.4 s
+Przetworzono 40 pacjentów | Czas: 64.5 s
+Przetworzono 50 pacjentów | Czas: 64.5 s
+Przetworzono 60 pacjentów | Czas: 65.1 s
+Przetworzono 70 pacjentów | Czas: 64.9 s
+Przetworzono 80 pacjentów | Czas: 64.4 s
+Przetworzono 90 pacjentów | Czas: 64.5 s
+Przetworzono 100 pacjentów | Czas: 64.4 s
+Przetworzono 110 pacjentów | Czas: 65.1 s
+Przetworzono 120 pacjentów | Czas: 64.5 s
+Przetworzono 130 pacjentów | Czas: 64.4 s
+Przetworzono 140 pacjentów | Czas: 65.7 s
+Epoka 28/50 | Loss: 0.11188509920928753 | Czas epoki: 951.3255941867828
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 58.0 s
+Przetworzono 20 pacjentów | Czas: 64.4 s
+Przetworzono 30 pacjentów | Czas: 64.5 s
+Przetworzono 40 pacjentów | Czas: 65.0 s
+Przetworzono 50 pacjentów | Czas: 64.3 s
+Przetworzono 60 pacjentów | Czas: 64.6 s
+Przetworzono 70 pacjentów | Czas: 64.3 s
+Przetworzono 80 pacjentów | Czas: 64.5 s
+Przetworzono 90 pacjentów | Czas: 64.4 s
+Przetworzono 100 pacjentów | Czas: 64.5 s
+Przetworzono 110 pacjentów | Czas: 64.9 s
+Przetworzono 120 pacjentów | Czas: 64.4 s
+Przetworzono 130 pacjentów | Czas: 64.7 s
+Przetworzono 140 pacjentów | Czas: 64.6 s
+Epoka 29/50 | Loss: 0.1160149457199233 | Czas epoki: 949.4161510467529
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 58.7 s
+Przetworzono 20 pacjentów | Czas: 64.4 s
+Przetworzono 30 pacjentów | Czas: 64.4 s
+Przetworzono 40 pacjentów | Czas: 64.5 s
+Przetworzono 50 pacjentów | Czas: 65.1 s
+Przetworzono 60 pacjentów | Czas: 64.6 s
+Przetworzono 70 pacjentów | Czas: 64.4 s
+Przetworzono 80 pacjentów | Czas: 64.5 s
+Przetworzono 90 pacjentów | Czas: 65.7 s
+Przetworzono 100 pacjentów | Czas: 64.7 s
+Przetworzono 110 pacjentów | Czas: 64.6 s
+Przetworzono 120 pacjentów | Czas: 65.0 s
+Przetworzono 130 pacjentów | Czas: 65.0 s
+Przetworzono 140 pacjentów | Czas: 64.6 s
+Epoka 30/50 | Loss: 0.11515426620536921 | Czas epoki: 951.7589111328125
+Val_loss: 0.1428735132018725
+dice: 0.6623389969269434 | iou: 0.5544298042853674 | swoistosc: 0.9897800551520454 | czulosc: 0.8058350086212158
+--------------------------------------------------
+Zapisano nowe wagi na dysku (Błąd: 0.1429)
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 58.7 s
+Przetworzono 20 pacjentów | Czas: 64.9 s
+Przetworzono 30 pacjentów | Czas: 64.4 s
+Przetworzono 40 pacjentów | Czas: 64.6 s
+Przetworzono 50 pacjentów | Czas: 65.2 s
+Przetworzono 60 pacjentów | Czas: 64.7 s
+Przetworzono 70 pacjentów | Czas: 64.7 s
+Przetworzono 80 pacjentów | Czas: 64.8 s
+Przetworzono 90 pacjentów | Czas: 64.6 s
+Przetworzono 100 pacjentów | Czas: 65.3 s
+Przetworzono 110 pacjentów | Czas: 65.6 s
+Przetworzono 120 pacjentów | Czas: 64.4 s
+Przetworzono 130 pacjentów | Czas: 65.1 s
+Przetworzono 140 pacjentów | Czas: 64.5 s
+Epoka 31/50 | Loss: 0.10817700507892232 | Czas epoki: 954.2141802310944
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 58.3 s
+Przetworzono 20 pacjentów | Czas: 64.5 s
+Przetworzono 30 pacjentów | Czas: 64.5 s
+Przetworzono 40 pacjentów | Czas: 64.4 s
+Przetworzono 50 pacjentów | Czas: 64.7 s
+Przetworzono 60 pacjentów | Czas: 64.4 s
+Przetworzono 70 pacjentów | Czas: 64.5 s
+Przetworzono 80 pacjentów | Czas: 64.5 s
+Przetworzono 90 pacjentów | Czas: 64.5 s
+Przetworzono 100 pacjentów | Czas: 65.3 s
+Przetworzono 110 pacjentów | Czas: 64.6 s
+Przetworzono 120 pacjentów | Czas: 64.6 s
+Przetworzono 130 pacjentów | Czas: 64.7 s
+Przetworzono 140 pacjentów | Czas: 64.8 s
+Epoka 32/50 | Loss: 0.10399753651043185 | Czas epoki: 950.978698015213
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 58.6 s
+Przetworzono 20 pacjentów | Czas: 64.5 s
+Przetworzono 30 pacjentów | Czas: 64.6 s
+Przetworzono 40 pacjentów | Czas: 64.5 s
+Przetworzono 50 pacjentów | Czas: 64.7 s
+Przetworzono 60 pacjentów | Czas: 64.5 s
+Przetworzono 70 pacjentów | Czas: 64.5 s
+Przetworzono 80 pacjentów | Czas: 64.6 s
+Przetworzono 90 pacjentów | Czas: 64.7 s
+Przetworzono 100 pacjentów | Czas: 64.5 s
+Przetworzono 110 pacjentów | Czas: 64.5 s
+Przetworzono 120 pacjentów | Czas: 64.6 s
+Przetworzono 130 pacjentów | Czas: 64.5 s
+Przetworzono 140 pacjentów | Czas: 64.8 s
+Epoka 33/50 | Loss: 0.10338981097348693 | Czas epoki: 949.5649390220642
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 58.1 s
+Przetworzono 20 pacjentów | Czas: 64.6 s
+Przetworzono 30 pacjentów | Czas: 64.5 s
+Przetworzono 40 pacjentów | Czas: 64.5 s
+Przetworzono 50 pacjentów | Czas: 64.8 s
+Przetworzono 60 pacjentów | Czas: 64.6 s
+Przetworzono 70 pacjentów | Czas: 65.0 s
+Przetworzono 80 pacjentów | Czas: 64.6 s
+Przetworzono 90 pacjentów | Czas: 64.5 s
+Przetworzono 100 pacjentów | Czas: 64.6 s
+Przetworzono 110 pacjentów | Czas: 64.4 s
+Przetworzono 120 pacjentów | Czas: 64.4 s
+Przetworzono 130 pacjentów | Czas: 64.8 s
+Przetworzono 140 pacjentów | Czas: 64.7 s
+Epoka 34/50 | Loss: 0.0974106571960206 | Czas epoki: 949.9665269851685
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 58.0 s
+Przetworzono 20 pacjentów | Czas: 64.3 s
+Przetworzono 30 pacjentów | Czas: 64.7 s
+Przetworzono 40 pacjentów | Czas: 64.5 s
+Przetworzono 50 pacjentów | Czas: 64.5 s
+Przetworzono 60 pacjentów | Czas: 65.2 s
+Przetworzono 70 pacjentów | Czas: 64.2 s
+Przetworzono 80 pacjentów | Czas: 64.7 s
+Przetworzono 90 pacjentów | Czas: 64.6 s
+Przetworzono 100 pacjentów | Czas: 64.5 s
+Przetworzono 110 pacjentów | Czas: 64.6 s
+Przetworzono 120 pacjentów | Czas: 64.4 s
+Przetworzono 130 pacjentów | Czas: 64.6 s
+Przetworzono 140 pacjentów | Czas: 64.7 s
+Epoka 35/50 | Loss: 0.10276413561941004 | Czas epoki: 949.2695879936218
+Val_loss: 0.11463776955174075
+dice: 0.684712098704444 | iou: 0.5794998423920737 | swoistosc: 0.9964094724920061 | czulosc: 0.7102286550733778
+--------------------------------------------------
+Zapisano nowe wagi na dysku (Błąd: 0.1146)
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 58.9 s
+Przetworzono 20 pacjentów | Czas: 64.6 s
+Przetworzono 30 pacjentów | Czas: 65.1 s
+Przetworzono 40 pacjentów | Czas: 64.7 s
+Przetworzono 50 pacjentów | Czas: 64.5 s
+Przetworzono 60 pacjentów | Czas: 64.6 s
+Przetworzono 70 pacjentów | Czas: 64.7 s
+Przetworzono 80 pacjentów | Czas: 64.4 s
+Przetworzono 90 pacjentów | Czas: 64.8 s
+Przetworzono 100 pacjentów | Czas: 64.9 s
+Przetworzono 110 pacjentów | Czas: 65.1 s
+Przetworzono 120 pacjentów | Czas: 64.6 s
+Przetworzono 130 pacjentów | Czas: 64.2 s
+Przetworzono 140 pacjentów | Czas: 64.7 s
+Epoka 36/50 | Loss: 0.09971662821108793 | Czas epoki: 952.0022511482239
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 58.5 s
+Przetworzono 20 pacjentów | Czas: 65.1 s
+Przetworzono 30 pacjentów | Czas: 64.9 s
+Przetworzono 40 pacjentów | Czas: 64.5 s
+Przetworzono 50 pacjentów | Czas: 64.5 s
+Przetworzono 60 pacjentów | Czas: 64.7 s
+Przetworzono 70 pacjentów | Czas: 64.5 s
+Przetworzono 80 pacjentów | Czas: 64.6 s
+Przetworzono 90 pacjentów | Czas: 64.6 s
+Przetworzono 100 pacjentów | Czas: 64.5 s
+Przetworzono 110 pacjentów | Czas: 64.6 s
+Przetworzono 120 pacjentów | Czas: 64.5 s
+Przetworzono 130 pacjentów | Czas: 64.6 s
+Przetworzono 140 pacjentów | Czas: 64.9 s
+Epoka 37/50 | Loss: 0.09828802365429547 | Czas epoki: 950.7194409370422
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 58.1 s
+Przetworzono 20 pacjentów | Czas: 64.4 s
+Przetworzono 30 pacjentów | Czas: 64.3 s
+Przetworzono 40 pacjentów | Czas: 65.0 s
+Przetworzono 50 pacjentów | Czas: 64.5 s
+Przetworzono 60 pacjentów | Czas: 64.5 s
+Przetworzono 70 pacjentów | Czas: 64.8 s
+Przetworzono 80 pacjentów | Czas: 64.4 s
+Przetworzono 90 pacjentów | Czas: 65.4 s
+Przetworzono 100 pacjentów | Czas: 64.5 s
+Przetworzono 110 pacjentów | Czas: 64.5 s
+Przetworzono 120 pacjentów | Czas: 64.4 s
+Przetworzono 130 pacjentów | Czas: 64.5 s
+Przetworzono 140 pacjentów | Czas: 64.7 s
+Epoka 38/50 | Loss: 0.0967086594627828 | Czas epoki: 949.6540410518646
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 58.8 s
+Przetworzono 20 pacjentów | Czas: 64.4 s
+Przetworzono 30 pacjentów | Czas: 64.6 s
+Przetworzono 40 pacjentów | Czas: 64.6 s
+Przetworzono 50 pacjentów | Czas: 64.5 s
+Przetworzono 60 pacjentów | Czas: 64.5 s
+Przetworzono 70 pacjentów | Czas: 65.8 s
+Przetworzono 80 pacjentów | Czas: 64.7 s
+Przetworzono 90 pacjentów | Czas: 65.3 s
+Przetworzono 100 pacjentów | Czas: 64.6 s
+Przetworzono 110 pacjentów | Czas: 65.6 s
+Przetworzono 120 pacjentów | Czas: 64.8 s
+Przetworzono 130 pacjentów | Czas: 64.5 s
+Przetworzono 140 pacjentów | Czas: 65.3 s
+Epoka 39/50 | Loss: 0.09736896458328986 | Czas epoki: 953.7629809379578
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 58.0 s
+Przetworzono 20 pacjentów | Czas: 64.9 s
+Przetworzono 30 pacjentów | Czas: 64.5 s
+Przetworzono 40 pacjentów | Czas: 64.7 s
+Przetworzono 50 pacjentów | Czas: 64.5 s
+Przetworzono 60 pacjentów | Czas: 65.0 s
+Przetworzono 70 pacjentów | Czas: 64.4 s
+Przetworzono 80 pacjentów | Czas: 64.5 s
+Przetworzono 90 pacjentów | Czas: 64.6 s
+Przetworzono 100 pacjentów | Czas: 64.4 s
+Przetworzono 110 pacjentów | Czas: 64.4 s
+Przetworzono 120 pacjentów | Czas: 64.8 s
+Przetworzono 130 pacjentów | Czas: 64.6 s
+Przetworzono 140 pacjentów | Czas: 65.4 s
+Epoka 40/50 | Loss: 0.09570779823729782 | Czas epoki: 950.2761719226837
+Val_loss: 0.1224211361259222
+dice: 0.6936706403891245 | iou: 0.5901614063315921 | swoistosc: 0.9917590684360928 | czulosc: 0.8126935064792633
+--------------------------------------------------
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 57.8 s
+Przetworzono 20 pacjentów | Czas: 64.5 s
+Przetworzono 30 pacjentów | Czas: 64.5 s
+Przetworzono 40 pacjentów | Czas: 64.5 s
+Przetworzono 50 pacjentów | Czas: 65.7 s
+Przetworzono 60 pacjentów | Czas: 64.6 s
+Przetworzono 70 pacjentów | Czas: 65.1 s
+Przetworzono 80 pacjentów | Czas: 64.6 s
+Przetworzono 90 pacjentów | Czas: 65.1 s
+Przetworzono 100 pacjentów | Czas: 65.2 s
+Przetworzono 110 pacjentów | Czas: 64.6 s
+Przetworzono 120 pacjentów | Czas: 64.4 s
+Przetworzono 130 pacjentów | Czas: 64.9 s
+Przetworzono 140 pacjentów | Czas: 64.5 s
+Epoka 41/50 | Loss: 0.09279068878718785 | Czas epoki: 952.0529379844666
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 58.3 s
+Przetworzono 20 pacjentów | Czas: 64.7 s
+Przetworzono 30 pacjentów | Czas: 64.7 s
+Przetworzono 40 pacjentów | Czas: 64.7 s
+Przetworzono 50 pacjentów | Czas: 64.6 s
+Przetworzono 60 pacjentów | Czas: 64.6 s
+Przetworzono 70 pacjentów | Czas: 64.7 s
+Przetworzono 80 pacjentów | Czas: 64.5 s
+Przetworzono 90 pacjentów | Czas: 64.4 s
+Przetworzono 100 pacjentów | Czas: 64.9 s
+Przetworzono 110 pacjentów | Czas: 64.7 s
+Przetworzono 120 pacjentów | Czas: 64.9 s
+Przetworzono 130 pacjentów | Czas: 64.6 s
+Przetworzono 140 pacjentów | Czas: 64.4 s
+Epoka 42/50 | Loss: 0.09140226604784427 | Czas epoki: 950.1656959056854
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 58.0 s
+Przetworzono 20 pacjentów | Czas: 64.6 s
+Przetworzono 30 pacjentów | Czas: 64.7 s
+Przetworzono 40 pacjentów | Czas: 64.4 s
+Przetworzono 50 pacjentów | Czas: 65.8 s
+Przetworzono 60 pacjentów | Czas: 65.4 s
+Przetworzono 70 pacjentów | Czas: 64.8 s
+Przetworzono 80 pacjentów | Czas: 65.1 s
+Przetworzono 90 pacjentów | Czas: 64.2 s
+Przetworzono 100 pacjentów | Czas: 64.4 s
+Przetworzono 110 pacjentów | Czas: 64.7 s
+Przetworzono 120 pacjentów | Czas: 64.5 s
+Przetworzono 130 pacjentów | Czas: 64.9 s
+Przetworzono 140 pacjentów | Czas: 64.6 s
+Epoka 43/50 | Loss: 0.09071163876222915 | Czas epoki: 951.6406919956207
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 58.0 s
+Przetworzono 20 pacjentów | Czas: 64.6 s
+Przetworzono 30 pacjentów | Czas: 64.4 s
+Przetworzono 40 pacjentów | Czas: 64.5 s
+Przetworzono 50 pacjentów | Czas: 65.1 s
+Przetworzono 60 pacjentów | Czas: 64.4 s
+Przetworzono 70 pacjentów | Czas: 64.3 s
+Przetworzono 80 pacjentów | Czas: 64.8 s
+Przetworzono 90 pacjentów | Czas: 64.6 s
+Przetworzono 100 pacjentów | Czas: 64.6 s
+Przetworzono 110 pacjentów | Czas: 64.4 s
+Przetworzono 120 pacjentów | Czas: 64.9 s
+Przetworzono 130 pacjentów | Czas: 64.4 s
+Przetworzono 140 pacjentów | Czas: 64.6 s
+Epoka 44/50 | Loss: 0.08812953772492149 | Czas epoki: 949.1075091362
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 57.9 s
+Przetworzono 20 pacjentów | Czas: 64.5 s
+Przetworzono 30 pacjentów | Czas: 64.7 s
+Przetworzono 40 pacjentów | Czas: 64.5 s
+Przetworzono 50 pacjentów | Czas: 64.6 s
+Przetworzono 60 pacjentów | Czas: 64.5 s
+Przetworzono 70 pacjentów | Czas: 64.7 s
+Przetworzono 80 pacjentów | Czas: 64.7 s
+Przetworzono 90 pacjentów | Czas: 65.1 s
+Przetworzono 100 pacjentów | Czas: 64.2 s
+Przetworzono 110 pacjentów | Czas: 65.9 s
+Przetworzono 120 pacjentów | Czas: 65.9 s
+Przetworzono 130 pacjentów | Czas: 66.1 s
+Przetworzono 140 pacjentów | Czas: 64.6 s
+Epoka 45/50 | Loss: 0.08832698467434669 | Czas epoki: 953.9444508552551
+Val_loss: 0.12260613383518325
+dice: 0.6988615377081765 | iou: 0.5963070922427707 | swoistosc: 0.991790105899175 | czulosc: 0.8008503913879395
+--------------------------------------------------
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 58.0 s
+Przetworzono 20 pacjentów | Czas: 64.6 s
+Przetworzono 30 pacjentów | Czas: 64.4 s
+Przetworzono 40 pacjentów | Czas: 64.7 s
+Przetworzono 50 pacjentów | Czas: 65.4 s
+Przetworzono 60 pacjentów | Czas: 64.9 s
+Przetworzono 70 pacjentów | Czas: 64.8 s
+Przetworzono 80 pacjentów | Czas: 64.6 s
+Przetworzono 90 pacjentów | Czas: 64.5 s
+Przetworzono 100 pacjentów | Czas: 64.6 s
+Przetworzono 110 pacjentów | Czas: 65.0 s
+Przetworzono 120 pacjentów | Czas: 64.9 s
+Przetworzono 130 pacjentów | Czas: 64.5 s
+Przetworzono 140 pacjentów | Czas: 64.7 s
+Epoka 46/50 | Loss: 0.08951633225898353 | Czas epoki: 951.7845728397369
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 57.9 s
+Przetworzono 20 pacjentów | Czas: 65.0 s
+Przetworzono 30 pacjentów | Czas: 64.5 s
+Przetworzono 40 pacjentów | Czas: 64.5 s
+Przetworzono 50 pacjentów | Czas: 64.5 s
+Przetworzono 60 pacjentów | Czas: 64.7 s
+Przetworzono 70 pacjentów | Czas: 64.8 s
+Przetworzono 80 pacjentów | Czas: 64.6 s
+Przetworzono 90 pacjentów | Czas: 65.1 s
+Przetworzono 100 pacjentów | Czas: 64.7 s
+Przetworzono 110 pacjentów | Czas: 64.9 s
+Przetworzono 120 pacjentów | Czas: 65.1 s
+Przetworzono 130 pacjentów | Czas: 64.9 s
+Przetworzono 140 pacjentów | Czas: 64.6 s
+Epoka 47/50 | Loss: 0.08959379632558141 | Czas epoki: 951.568874835968
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 58.1 s
+Przetworzono 20 pacjentów | Czas: 64.6 s
+Przetworzono 30 pacjentów | Czas: 64.4 s
+Przetworzono 40 pacjentów | Czas: 64.5 s
+Przetworzono 50 pacjentów | Czas: 64.9 s
+Przetworzono 60 pacjentów | Czas: 64.6 s
+Przetworzono 70 pacjentów | Czas: 64.8 s
+Przetworzono 80 pacjentów | Czas: 64.6 s
+Przetworzono 90 pacjentów | Czas: 64.5 s
+Przetworzono 100 pacjentów | Czas: 64.9 s
+Przetworzono 110 pacjentów | Czas: 64.5 s
+Przetworzono 120 pacjentów | Czas: 65.1 s
+Przetworzono 130 pacjentów | Czas: 64.9 s
+Przetworzono 140 pacjentów | Czas: 64.6 s
+Epoka 48/50 | Loss: 0.08644274961786205 | Czas epoki: 951.5026211738586
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 58.2 s
+Przetworzono 20 pacjentów | Czas: 64.4 s
+Przetworzono 30 pacjentów | Czas: 64.7 s
+Przetworzono 40 pacjentów | Czas: 64.6 s
+Przetworzono 50 pacjentów | Czas: 64.3 s
+Przetworzono 60 pacjentów | Czas: 64.6 s
+Przetworzono 70 pacjentów | Czas: 64.6 s
+Przetworzono 80 pacjentów | Czas: 64.6 s
+Przetworzono 90 pacjentów | Czas: 64.3 s
+Przetworzono 100 pacjentów | Czas: 64.9 s
+Przetworzono 110 pacjentów | Czas: 65.4 s
+Przetworzono 120 pacjentów | Czas: 64.7 s
+Przetworzono 130 pacjentów | Czas: 64.6 s
+Przetworzono 140 pacjentów | Czas: 64.6 s
+Epoka 49/50 | Loss: 0.08899348583959397 | Czas epoki: 950.419873714447
+--------------------------------------------------
+Przetworzono 10 pacjentów | Czas: 57.9 s
+Przetworzono 20 pacjentów | Czas: 65.3 s
+Przetworzono 30 pacjentów | Czas: 64.5 s
+Przetworzono 40 pacjentów | Czas: 64.5 s
+Przetworzono 50 pacjentów | Czas: 64.5 s
+Przetworzono 60 pacjentów | Czas: 64.6 s
+Przetworzono 70 pacjentów | Czas: 64.4 s
+Przetworzono 80 pacjentów | Czas: 64.6 s
+Przetworzono 90 pacjentów | Czas: 64.6 s
+Przetworzono 100 pacjentów | Czas: 65.1 s
+Przetworzono 110 pacjentów | Czas: 65.0 s
+Przetworzono 120 pacjentów | Czas: 64.5 s
+Przetworzono 130 pacjentów | Czas: 64.8 s
+Przetworzono 140 pacjentów | Czas: 64.4 s
+Epoka 50/50 | Loss: 0.08759138403701133 | Czas epoki: 950.3991017341614
+Val_loss: 0.11775214742455217
+dice: 0.7028846873177422 | iou: 0.601041853427887 | swoistosc: 0.9921807514296638 | czulosc: 0.8094856937726339
+--------------------------------------------------
+--------------------------------------------------
+
+Process finished with exit code 0
